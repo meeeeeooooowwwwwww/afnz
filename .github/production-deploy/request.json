@@ -1,5 +1,5 @@
 {
-  "requestedAt": "2026-12-06T23:49:23.511Z",
-  "operation": "deploy-exact-sha",
-  "targetSha": "0eab43ffca5b43fd4e80b81c51582e422c2c7aa1"
+  "requestedAt": null,
+  "operation": "none",
+  "targetSha": null
 }
