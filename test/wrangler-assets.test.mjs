@@ -17,7 +17,7 @@ const routes=[
  ["/services/ai-business-systems","Put AI to work"],
  ["/services/discovery-feasibility","Know what matters"],
  ["/services/product-brand-development","Build an offer people understand"],
- ["/projects","A history of building."],
+ ["/projects","Piripi &amp; Sons Real Estate"],
  ["/projects/grid-eater","America First is behind GRID EATER."],
  ["/projects/cdip","Developing the case for Canterbury"],
  ["/projects/websites/kiwi-gardeners","Kiwi Gardeners:"],
